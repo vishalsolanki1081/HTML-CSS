@@ -1,0 +1,41 @@
+body{
+    background-color: whitesmoke;
+    font-family: Arial, Helvetica, sans-serif;
+
+}
+#form{
+    width: 220px;
+    height: 400px;
+    background-color: bisque;
+    padding: 20px;
+    margin-top:  20px;
+    border-radius: 5px;
+    border: solid;
+
+}
+h2{
+    text-align: center;
+}
+label{
+    margin-top: 10px;
+}
+input{
+    width: 80%;
+    padding: 10px;}
+    button{
+    background-color: bisque;
+    color: white;
+    border: solid;
+    margin-top: 15px;
+    width: 100px;
+    color: black;
+    border-style: solid;
+    border-top: none
+    ;
+}
+#gender{
+    display: inline-flex;
+    align-items: center;
+    margin-right: 15px;
+    
+}

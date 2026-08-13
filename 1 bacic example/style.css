@@ -1,0 +1,16 @@
+#box {
+    height: 300px;
+    width: 60%;
+    background-color: red;
+}
+
+#box2 {
+    height: 200px;
+    width: 50%;
+    color: black;
+}
+
+#contaner {
+    height: 300px;
+    width: 505;
+}

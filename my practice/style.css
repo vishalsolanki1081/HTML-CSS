@@ -1,0 +1,104 @@
+    * {
+        margin: 0%;
+        font-family: sans-serif;
+        font-optical-sizing: auto;
+        font-style: inherit;
+    }
+    
+    #contaner {
+        height: auto;
+        width: 90%;
+        margin: auto;
+    }
+    
+    #logo {
+        height: 80px;
+        width: 80px;
+    }
+    
+    #header {
+        height: 90px;
+        padding: 15px;
+    }
+    
+    #heading {
+        height: 100px;
+        width: 200px;
+        margin-left: auto;
+        margin-top: 30px;
+    }
+    
+    #adress {
+        height: 100%;
+        width: 200px;
+        float: right;
+        margin-top: 1px;
+    }
+    
+    #nav {
+        height: 50px;
+        /* width: 100px; */
+        border-radius: 2px;
+        top: 5%;
+        position: -webkit-sticky;
+        background-color: darkgray;
+    }
+    
+    #nav ul {
+        list-style: none;
+        padding-top: 12px;
+    }
+    
+    #nav ul li {
+        display: inline;
+    }
+    
+    #nav ul li a {
+        color: whitesmoke;
+        text-decoration: wavy;
+        margin-left: 100px;
+        font-style: italic;
+        font-size: 20px;
+    }
+    
+    #banner {
+        height: 600px;
+        width: 100%;
+    }
+    #section{
+        height: 550px;
+        padding: 30px;
+
+    }
+   #section p{
+    text-align: justify;
+    line-height: 20px;
+   }
+   #box{
+    height: auto;
+    /* width: 50%; */
+    padding: 20px;
+    background-color: aqua;
+    
+   }
+   #box1{
+    height: 250px;
+
+
+   }
+   #boximg{
+    height: 230px;
+    width: 200px;
+    /* float: left; */
+   }
+   #boximage{
+    height: 230px;
+    width: 250px;
+
+   }
+   #boxcontent{
+    height: 230px;
+    width: auto;
+    float: right;
+    text-align: justify;
+   }

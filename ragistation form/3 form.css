@@ -1,0 +1,67 @@
+#box{
+
+    height: 300px;
+    width: 400px;
+    float: left;
+    border: solid;
+}
+#content{
+    justify-content: center;
+    
+}
+
+
+#form{
+    width: auto ;
+    height: 285px;
+    background-color: rgba(53, 75, 146, 0.8);
+    padding: 8px;
+    /* border-radius: 10px; */
+    box-shadow: 0 0 20px rgba(0, 0, o, 0.5);
+
+
+}
+
+#form h2{
+    text-align: center;
+    color: white;
+    margin-top: 0px;
+
+    
+}
+#row{
+    display: flex;
+    gap: 10px;
+    margin-bottom: 15px;
+}
+#row input{
+    width: 100%;
+    padding: 12px;
+    background: transparent;
+    border: solid;
+    border-radius: 5px;
+    color: white;
+    outline: none;
+}
+#row input::placeholder{
+    color: black;
+
+}
+#check{
+    margin: 15px; 
+    color:white;
+font-size: 15px;
+}
+
+  #button button  {
+    width: 100%;
+    padding: 2px;
+    
+    border: solid white;
+    border-radius: 5px;
+    color: rgb(12, 19, 78);
+    font-size: 16px;
+cursor: pointer;  }
+#button button :hover{
+    background-color: rgba(13, 35, 53, 0.511);
+}
